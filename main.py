@@ -4,4 +4,4 @@ TEXT = "Five more minutes and I'll become a person who exercises, answers emails
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+    f.write(TEXT.strip())
